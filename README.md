@@ -1,16 +1,27 @@
-# React + Vite
+# RestaurantEco
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+RestaurantEco — mijozlar va restoran jamoasini yagona platformada bog'laydigan restoran boshqaruv tizimi.
 
-Currently, two official plugins are available:
+## Texnologiyalar
+- React 19 + Vite
+- React Router
+- LocalStorage demo data (hozirgi frontend prototipi)
+- FastAPI + PostgreSQL (keyingi backend integratsiyasi uchun rejalashtirilgan)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Ishga tushirish
+```bash
+npm install
+npm run dev
+```
 
-## React Compiler
+## Hozirgi imkoniyatlar
+- Restoranlar katalogi va restoran sahifasi
+- Menyuni ko'rish va savatga taom qo'shish
+- Yetkazib berish buyurtmasini yaratish
+- Stolni sana, vaqt va mehmonlar soni bo'yicha band qilish
+- Mijoz buyurtmalari va hisobini ko'rish
+- Restoran egasi panelida buyurtmalarni ko'rish va holatini yangilash
+- Menyu, stol, xodim va bronlarni boshqarish uchun mavjud bo'limlar
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Muhim
+Hozirgi demo ma'lumotlari brauzer LocalStorage'ida saqlanadi. Bu ishlab chiqish prototipi: turli qurilmalar va foydalanuvchilar o'rtasida haqiqiy sinxronlash, server autentifikatsiyasi, PostgreSQL va real vaqt buyurtma xabarlari backend bosqichida ulanadi.
