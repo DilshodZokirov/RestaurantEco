@@ -10,7 +10,7 @@ export default function Navbar() {
             <Link to="/" className="logo">🌿 Yashil Dasturxon</Link>
             <div className="links">
                 <Link to="/">Restoranlar</Link>
-                {user?.role === "owner" && <Link to="/owner">Boshqaruv paneli</Link>}
+                {user?.role === "owner" && <Link to="/owner">Boshqaruv paneli</Link>}\n                {user?.role === "customer" && <Link to="/orders">Buyurtmalarim</Link>}
                 {user?.role === "staff" && <Link to="/staff">Ish paneli</Link>}
                 {user ? (
                     <>
