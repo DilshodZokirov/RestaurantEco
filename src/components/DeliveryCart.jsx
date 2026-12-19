@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { updateDB } from "../utils/storage";
+import { useAuth } from "../context/AuthContext";
 
-export default function DeliveryCart({ restaurant }) {
+export default function DeliveryCart({ restaurant }) {\n    const { user } = useAuth();
     const [cart, setCart] = useState({});
     const [address, setAddress] = useState("");
     const [phone, setPhone] = useState("");
