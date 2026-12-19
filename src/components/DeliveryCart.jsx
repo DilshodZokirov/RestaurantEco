@@ -2,7 +2,8 @@ import { useState } from "react";
 import { updateDB } from "../utils/storage";
 import { useAuth } from "../context/AuthContext";
 
-export default function DeliveryCart({ restaurant }) {\n    const { user } = useAuth();
+export default function DeliveryCart({ restaurant }) {
+    const { user } = useAuth();
     const [cart, setCart] = useState({});
     const [address, setAddress] = useState("");
     const [phone, setPhone] = useState("");
@@ -26,9 +27,11 @@ export default function DeliveryCart({ restaurant }) {\n    const { user } = use
             db.orders.push({
                 id: Date.now(),
                 restaurantId: restaurant.id,
+                customerId: user?.id,
+                customerName: user?.name || "Mehmon",
                 type: "delivery",
                 items: items.map((m) => ({ id: m.id, name: m.name, price: m.price, qty: cart[m.id] })),
-                total, address, phone,
+                total, address: address.trim(), phone: phone.trim(),
                 status: "new",
                 createdAt: new Date().toISOString(),
             });
